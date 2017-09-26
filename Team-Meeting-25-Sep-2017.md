@@ -24,6 +24,7 @@ Examples:
          i) Can make people shoot him
 
 To do list before next meeting:
+
    1.) Get pathfinding done
    2.) Get a turn based system going
 
