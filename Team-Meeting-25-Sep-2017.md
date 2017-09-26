@@ -4,7 +4,8 @@ Rogue-like features. At end of each map, player gets to choose between 2 or 3 it
 Each member of squad will be a certain archetype with special skills. Lets shoot for 3 or 4 skills for each squad member.
 
 Examples:
-   Sniper
+   
+    Sniper
     - Can heal
     - no range penalty
     -ability ideas
