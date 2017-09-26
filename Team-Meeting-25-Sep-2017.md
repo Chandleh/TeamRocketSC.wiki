@@ -31,8 +31,11 @@ To do list before next meeting:
 
 
 Other notes:
-    * map size was determined to be 3x3
-    * C sharp accent tutorials (youtube) for education
-      Link:      https://www.youtube.com/watch?v=4zO5ab05fVM&list=PL1bPKmY0c-wmfc6k6V7M_K7RRQftSXTaU
+    
+* map size was determined to be 3x3
+   
+* C sharp accent tutorials (youtube) for education
+     
+ Link:      https://www.youtube.com/watch?v=4zO5ab05fVM&list=PL1bPKmY0c-wmfc6k6V7M_K7RRQftSXTaU
 
     
